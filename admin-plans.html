@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title> admin plans </title>
+    </head>
+    <body>
+        <img src="image/logo.png" alt="Gym Logo">
+        <h1 > Admin Plans</h1>
+         <aside>
+            <nav>
+                <ul>
+                    <button><a href="membership.html">Members</a></button>
+                    <button><a href="classes.html">Classes</a></button>
+                    <button><a href="subscription.html">Subscription</a></button>
+                    <button> <a href="trainers.html">Trainers</a></button>
+                    <button> <a href="orders.html">Orders</a></button>
+                </ul>
+            </nav>
+        </aside>
+        <table border="1"> 
+            <caption>Existing Plans</caption>
+            <tr>
+                <th>Plan name</th>
+                <th>Price</th>
+                <th>Duration</th>
+                <th>Features</th>
+                <th>Actions</th>
+            </tr>
+            <tr>
+                <td>Bronze</td>
+                <td>$20</td>
+                <td>1 Month</td>
+                <td>acces to cardio room </td>
+                <td>
+                  <button type="button">Edit</button>
+                  <button type="button">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>Silver</td>
+                <td>$50</td>
+                <td>3 Months</td>
+                <td>Gym + Classes</td>
+                <td>
+                  <button type="button">Edit</button>
+                  <button type="button">Delete</button>
+                </td>
+            </tr>
+            <tr>
+                <td>Gold</td>
+                <td>$100</td>
+                <td>1 Year</td>
+                <td>All Facilities</td>
+                <td>
+                  <button type="button">Edit</button>
+                  <button type="button">Delete</button>
+                </td>
+            </tr> 
+        </table>
+        <h2> New Plan </h2>
+        <form>
+            <label for="plan">Plan Name:</label><br>
+            <input type="text" id="Plan" name="Plan">
+            <br><br>
+            <label for="Price"> Price:</label><br>
+            <input type="number" id="Price" name="Price">
+            <br><br>
+            <label for="Duration"> Duration :</label><br>
+            <input type="text" id="Duration" name="Duration">
+            <br><br>
+            <label for="Description">Description:</label><br>
+            <textarea id="Description" name="Description"></textarea>
+            <br><br>
+            <button type="submit">Add plan</button>   
+        </form>
+    </body>
+</html>

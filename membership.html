@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link rel="stylesheet" href="style.css">
+        <title> membership</title>
+    </head>
+    <body>
+        <header>
+          
+          <img src="image/logo.png" alt="Gym Logo">
+          <h1>Our plan cards</h1>
+    <nav>
+        <ul>
+            <button><a href="index.html">Home</a></button>
+            <button><a href="classes.html">Classes</a></button>
+            <button><a href="membership.html">Membership</a></button>
+            <button><a href="trainers.html">Trainers</a></button>
+            <button><a href="contract.html">Contact</a></button>
+        </ul>
+    </nav>
+        </header>
+        <section class="membership-plans">
+
+  <div class="plan">
+    <h3>Bronze</h3>
+    <p>Monthly Plan</p>
+
+    <dl>
+      <dt>Features</dt>
+      <dd>Access to cardio room</dd>
+      <dd> personal training session</dd>
+      <dd>free water bottle</dd>
+    </dl>
+  </div>
+
+  <div class="plan">
+    <h3>Silver</h3>
+    <p>Quarterly Plan</p>
+
+    <dl>
+      <dt>Features</dt>
+      <dd>Acces to all classe</dd>
+      <dd>personal training session</dd>
+      <dd>Free gym T-shirt</dd>
+    </dl>
+  </div>
+
+  <div class="plan">
+    <h3>Gold</h3>
+    <p>Annual Plan</p>
+
+    <dl>
+      <dt>Features</dt>
+      <dd>Unlimited access to all facilities</dd>
+      <dd>monthly personal training</dd>
+      <dd>Free gym merchandise</dd>
+    </dl>
+  </div>
+
+</section>
+        <form>
+           
+            <input type="text" name="fullname" placeholder="Full name"  required>
+            <br>
+            
+            <input type="email" name="email" placeholder="Email"  required>
+            <br>
+            
+            <input type="tel" name="phone" placeholder="Phone"  required>
+            <br>
+            <label style="background-color: rgb(255, 255, 255);color:rgb(120, 113, 113) ;font-family: arial;">Date of Birth </label>
+            <input type="date" name="dob" required>
+            <br>
+           <p>Select Plan:</p>
+           <input type="radio" id="bronze" name="plan" value="Bronze">
+           <label for="bronze">Bronze</label>
+           <input type="radio" id="silver" name="plan" value="Silver">
+           <label for="silver">Silver</label>
+           <input type="radio" id="gold" name="plan" value="Gold">
+           <label for="gold">Gold</label>
+           <br>
+          <input type="checkbox" id="terms" required>
+          <label for="terms">I agree to the terms and conditions</label>
+          <br><br>
+          <button type="submit">Submit</button>
+        </form>
+        <section class="payment-methode">
+            <h4 style="text-decoration:underline ;"> Payment Methods</h4>
+            <span> Visa</span>
+            <span> MasterCard</span>
+            <span> Paypal</span>
+        </section>
+
+    </body>
+</html>

@@ -1,0 +1,138 @@
+header {
+display: flex;
+align-items: center;
+justify-content: space-between;
+}
+
+header img {
+height: 200px;
+}
+nav ul{
+display: flex;
+list-style: none;
+gap: 20px;
+padding-right: 10px;
+}
+.h2{
+  color: rgb(0, 0, 0);
+}
+body{
+  background-color: rgb(190, 165, 189);
+}
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px;
+background:rgb(190, 165, 189);
+}
+
+button{
+  background-color: white;
+  color:rgb(89, 26, 107);
+  border-radius: 10px;
+  height: 30px ;
+  width: 100px;
+  padding-left:5px;
+  padding-right: 5px;
+}
+
+.membership-plans{
+  display:flex;
+  gap:30px;
+  justify-content:center;
+  margin-top:40px;
+  margin-bottom: 30PX;
+}
+
+.plan{
+ background:#eee;
+ padding:25px;
+ width:250px;
+ border-radius:10px;
+ text-align:center;
+ transition:0.3s;
+
+}
+
+.plan:hover{
+background:purple;
+color:white;
+transform:scale(1.05);
+cursor:pointer;
+}
+
+.trainers{
+   display:flex;
+  gap:10px;
+  justify-content:center;
+  margin-top:40px;
+  margin-bottom: 30PX;
+}
+
+.Join-Now{
+  border-color: #551A8B;
+  background-color: rgb(190, 165, 189);
+  font-size: 20px;
+  border-style: solid;
+  border-width: 2px;
+  margin-left: 500px;
+  margin-top: 1000px;
+  margin-bottom: 100px;
+  text-decoration: none;
+  padding: 20PX 20px 20px 20px;
+  border-radius: 20PX;
+
+
+}
+.Join-Now:hover{
+  background-color: #551A8B;
+  color:  rgb(190, 165, 189);
+}
+
+.input-box input{
+ margin-bottom: 10px;
+ margin-top: 0px;
+ height: 20px;
+  
+  
+
+}
+
+
+
+
+@media (max-width:1024px){
+
+.cards{
+grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media (max-width:768px){
+
+nav ul{
+flex-direction:column;
+align-items:center;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+}
+
+@media (max-width:480px){
+
+header{
+flex-direction:column;
+text-align:center;
+}
+
+.logo{
+width:100px;
+}
+
+}
